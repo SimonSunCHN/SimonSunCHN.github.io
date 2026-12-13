@@ -17,3 +17,5 @@
 ::link{url="https://mikeogilvy.github.io/blog/" title="Mike's Blog"}
 
 ::link{url="https://riebecksblog.idv.hk/" title="Riebeck's Blog" description="está lloviendo en Macondo"}
+
+::link{url="https://bittersnow.top/#" title="苦雪先生的碎碎念"}
